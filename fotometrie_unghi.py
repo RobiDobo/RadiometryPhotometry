@@ -1,6 +1,6 @@
 import matplotlib.pyplot as plt
 import numpy as np
-
+#teoretic vs masurat
 angles = np.array([0, 45, 90])
 angles_rad = np.radians(angles)
 
